@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: url(images/bg-desktop.png);
+    background-color: hsl(229, 57%, 11%);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+}
+
+main {
+    height: 100vh;
+   display: flex; 
+   justify-content: center;
+   align-items: center;
+   gap: 1.875em;
+}
+
+#files-section {
+    background-color:  hsl(228, 56%, 26%);
+    padding: 1.88em 7.5em 1.88em 1.88em;
+    border-radius: 0.32em 5em 0.32em 0.32em;  
+}
+
+
+img.logo {
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+    max-width: 100px;
+    margin-bottom: 1.2em;
+}
+
+.files-part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625em;
+   
+}
+
+.file {
+    background-color: hsl(229, 57%, 11%);
+    border-radius: 8px;
+    display: block;
+    width: 38px;
+    height: 40px;
+}
+
+img.document {
+    padding: 0.55em;
+}
+
+img.folder {
+    padding: 0.6875em 0.55em;
+}
+
+img.upload {
+    padding: 0.7813em 0.55em;
+}
+
+#storage-part {
+    background-color: hsl(228, 56%, 26%);
+    padding: 1.25em 2.5em;
+    font-family: Raleway, sans-serif;
+    position: relative;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 500px;
+    height: 100%;
+    max-height: 110px;
+    margin-bottom: -40px;
+}
+
+.position-div {
+    position: absolute;
+    top: -20px;
+    right: 30px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 5px 10px;
+    border-radius: 5px 5px 0 5px;
+}
+
+span.gb-left {
+    color: hsl(229, 7%, 55%);
+    font-size: 0.5rem;
+    font-weight: 700;
+    
+}
+
+.storage-left {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 0;
+    color: hsl(225, 5%, 71%);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+span.blue-color {
+    color:  hsl(243, 100%, 93%);
+}
+
+#storage {
+    width: 100%;
+}
+
+div.start-end {
+    display: flex;
+    justify-content: space-between;
+    color: hsl(0, 0%, 100%);
+    font-size: 0.7rem;
+}
+
+span.numbers {
+    font-size: 0.9rem;
+}
+
+@media(max-width:600px) {
+    body {
+        font-size: 16px;
+        background: url(images/bg-mobile.png);
+        background-repeat: no-repeat;
+        background-position: bottom center;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
+    }
+
+    #storage-part {
+        width: 50%;
+        position: relative;
+        width: 100%;
+        max-width: 291px;
+        padding: 0.625em 1.875em;
+    }
+
+
+    .position-div {
+        position: absolute;
+        top: 95px;
+        right: 30%;
+        padding: 0.63em;
+        border-radius: 5px;
+    }
+
+    .storage-left {
+        font-size: 1.8rem;
+    }
+
+    .gb-left {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    .fylo {
+        height: auto;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    @media(min-width:601px) and (max-width:960px) {
+
+        html {
+            font-size: 18px;
+        }
+        body {
+            font-size: 18px;
+        }
+    }
+
+    @media(min-width:961px) {
+        html{
+            font-size: 20px;
+        }
+
+        body{
+            font-size: 20px;
+        }
+    }
+}
+
